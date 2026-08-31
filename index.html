@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="GetData()">
+    <div class="app">
+      <div class="sidebar">
+        <h1>Board</h1>
+        <div onclick="showPanel('panel-create')" class="menu-item active">Create</div>
+        <div onclick="showPanel('panel-todo')" class="menu-item">To Do</div>
+        <div onclick="showPanel('panel-progress')" class="menu-item">In Progress</div>
+        <div onclick="showPanel('panel-completed')" class="menu-item">Completed</div>
+      </div>
+
+      <div class="content">
+        <button class="menu-toggle" id="menuToggle">=</button>
+
+        <div class="panel active" id="panel-create">
+          <div class="form-Div">
+            <h1>Create</h1>
+            <form
+              class="actualForm"
+              onsubmit="
+                handleSubmit(event);
+                GetData();
+              "
+            >
+              <div class="formDiv">
+                <div class="enter-data"><p>Enter Data</p></div>
+                <div class="form">
+                  <p>Title</p>
+                  <input id="title" name="title" type="text" required />
+                  <p>Description</p>
+                  <input
+                    id="description"
+                    name="description"
+                    type="text"
+                    required
+                  />
+                  <p>Due Date</p>
+                  <input id="date" name="date" type="date" required />
+                  <p>State</p>
+                  <select id="state" name="state" class="state">
+                    <option value="">Please select a state</option>
+                    <option value="to-do">To Do</option>
+                    <option value="in-progress">In Progress</option>
+                    <option value="completed">Completed</option>
+                  </select>
+                  <button type="submit" class="submit">Submit</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-todo">
+          <div class="to-do">
+            <h1>To Do</h1>
+            <div class="AllData-todo"></div>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-progress">
+          <div class="in-progress">
+            <h1>In Progress</h1>
+            <div class="AllData-progress"></div>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-completed">
+          <div class="completed">
+            <h1>Completed</h1>
+            <div class="AllData-completed"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>s
+  </body>
+</html>

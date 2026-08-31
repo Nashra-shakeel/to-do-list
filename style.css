@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    margin: 0%;
+    font-family: "Noto Sans";
+
+}
+
+* {
+    box-sizing: border-box;
+
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+    background: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+    background-color: hsl(226, 27%, 37%);
+    padding: 20px 10px;
+    overflow: auto;
+    transition: margin-left 0.25s ease, opacity 0.2s ease;
+}
+
+.sidebar.closed {
+    margin-left: -220px;
+}
+
+.sidebar h1 {
+    color: hsl(0, 0%, 93%);
+    font-size: 1.3rem;
+    margin: 0 0 20px 10px;
+}
+
+.menu-item {
+    color: hsl(0, 0%, 93%);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.menu-item:hover {
+    background-color: hsl(226, 25%, 30%);
+}
+
+.menu-item.active {
+    background-color: hsl(225, 26%, 69%);
+    color: hsl(226, 25%, 17%);
+}
+
+.menu-toggle {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: hsl(226, 27%, 37%);
+    color: hsl(0, 0%, 93%);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 18px;
+    transition: left 0.25s ease;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+    padding-top: 70px;
+    overflow: auto;
+    position: relative;
+}
+
+.panel {
+    display: none;
+}
+
+.panel.active {
+    display: block;
+}
+
+.form-Div,
+.to-do,
+.in-progress,
+.completed {
+    background-color: hsl(226, 27%, 37%);
+    border-radius: 20px;
+    padding: 5px 10px;
+    min-height: 93vh;
+    overflow: auto;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, #091540 0%, #1f2d56 100%);
+}
+
+.titleTag {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0%;
+}
+
+.descriptionTag {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.dateTag {
+    font-style: italic;
+    color: hsl(224, 19%, 89%);
+    font-weight: 600;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+.dateTag button{
+    border-radius: 10px;
+}
+.formDiv,
+.dataDiv {
+    background-color: hsl(226, 27%, 37%);
+    border-radius: 10px;
+    padding: 10px;
+    color: hsl(224, 19%, 89%);
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+h1 {
+    color: hsl(0, 0%, 78%);
+}
+
+input {
+    border-radius: 5px;
+    padding: 0px 0px 10px 0px;
+}
+
+.enter-data {
+    color: hsl(224, 19%, 89%);
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.submit {
+    padding: 5px;
+    border-radius: 10px;
+    background-color: #091540;
+    margin-top: 10px;
+    color: hsl(200, 60%, 99%);
+    font-size: 15px;
+    border: none;
+}
+
+select {
+    padding: 0px 0px 10px 0px;
+}
+
+.dataDiv {
+    position: relative;
+    cursor: pointer;
+}
+
+.state-change {
+    margin-top: 10px;
+    background-color: hsl(225, 23%, 24%);
+    border-radius: 10px;
+    padding: 10px;
+    color: hsl(0, 0%, 93%);
+    position: absolute;
+    top: 2%;
+    left: 37%;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
